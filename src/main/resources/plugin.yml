@@ -1,0 +1,16 @@
+name: HeadSplitter
+version: 1.1.0
+main: com.smp.headsplitter.HeadSplitterPlugin
+api-version: '1.21'
+description: Custom SMP weapon HEAD SPLITTER with animated Shield Breaker, Venom Strike, and Gravitational Pull.
+
+commands:
+  headsplitter:
+    description: Give the HEAD SPLITTER axe to yourself or another player.
+    usage: /headsplitter [player]
+    permission: headsplitter.give
+
+permissions:
+  headsplitter.give:
+    description: Allows giving the HEAD SPLITTER weapon.
+    default: op
